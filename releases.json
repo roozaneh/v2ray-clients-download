@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T20:00:48.367883+00:00",
+  "last_updated": "2026-12-06T06:24:57.069474+00:00",
   "clients": {
     "v2rayNG": {
       "repo": "2dust/v2rayNG",
@@ -27,11 +27,11 @@
     },
     "SingBox": {
       "repo": "SagerNet/sing-box",
-      "tag": "v1.14.7",
-      "asset_name": "SFA-1.14.7-universal.apk",
-      "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-universal.apk",
-      "size_mb": 122.65,
-      "updated_at": "2026-12-01T10:17:42Z"
+      "tag": "v1.14.8",
+      "asset_name": "SFA-1.14.8-universal.apk",
+      "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/SFA-1.14.8-universal.apk",
+      "size_mb": 122.85,
+      "updated_at": "2026-12-06T04:50:00Z"
     },
     "Hiddify_Android": {
       "repo": "hiddify/hiddify-app",
