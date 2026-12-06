@@ -442,11 +442,13 @@
   <script data-goatcounter="https://roozaneh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <!-- Microsoft Clarity Tracking -->
   <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zip7qlr39v");
+    if (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') {
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zip7qlr39v");
+    }
   </script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="8f704d9b-b967-4e18-9dc1-bbb9d14583bb"></script>
 </head>
@@ -503,46 +505,79 @@
         </p>
 
         <div class="hero-actions">
-          <a href="#downloads" class="btn btn-primary btn-lg">
-            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            <span>مشاهده و دانلود کلاینت‌ها</span>
+          <a href="https://t.me/RoozanehNetBot?start=dl_clients" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            <span>دریافت تست رایگان ۳ روزه (۲ تا ۳ گیگ)</span>
           </a>
-          <a href="https://t.me/RoozanehNetBot?start=dl_clients" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
-            <span>دریافت تست رایگان ۳ روزه</span>
+          <a href="#downloads" class="btn btn-secondary btn-lg">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>همه ۹ کلاینت و فیلتر سیستم‌عامل</span>
           </a>
         </div>
       </div>
 
-      <!-- Trust Pillars -->
-      <div class="bento-grid bento-grid--4" style="text-align: right;">
-        <div class="apple-card">
-          <div class="apple-card-icon" aria-hidden="true">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+      <!-- Above-the-Fold Quick Downloads -->
+      <div class="bento-grid bento-grid--4 quick-dl-grid" aria-label="دانلود سریع کلاینت‌های اصلی">
+        <div class="apple-card quick-dl-card">
+          <div class="quick-dl-head">
+            <img src="assets/icons/v2rayng.png" alt="v2rayNG" width="38" height="38">
+            <div>
+              <h2 class="quick-dl-name"><bdi>v2rayNG</bdi></h2>
+              <span class="quick-dl-os">اندروید • نسخه ۲.۳.۱۵</span>
+            </div>
           </div>
-          <h2 class="apple-card-title" style="font-size: 16px;">اصالت سورس گیت‌هاب</h2>
-          <p class="apple-card-desc">باینری‌های خام و بدون دستکاری؛ قابل راستی‌آزمایی با <bdi>SHA-256</bdi> سازنده اصلی.</p>
-        </div>
-        <div class="apple-card">
-          <div class="apple-card-icon" aria-hidden="true">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          <div class="quick-dl-actions">
+            <a href="https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk" class="btn btn-primary btn-sm w-full">دانلود مستقیم APK</a>
+            <a href="apps/v2rayng.html" class="btn btn-ghost btn-sm w-full">راهنما و معماری‌ها ←</a>
           </div>
-          <h2 class="apple-card-title" style="font-size: 16px;">انتقال ۱۰۰٪ حجم (<bdi>Rollover</bdi>)</h2>
-          <p class="apple-card-desc">در تمدید پیش از انقضا یا تا ۳۰ روز بعد، تمام حجم باقی‌مانده به دوره جدید منتقل می‌شود.</p>
         </div>
-        <div class="apple-card">
-          <div class="apple-card-icon" aria-hidden="true">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+
+        <div class="apple-card quick-dl-card">
+          <div class="quick-dl-head">
+            <img src="assets/icons/streisand.png" alt="Streisand" width="38" height="38">
+            <div>
+              <h2 class="quick-dl-name"><bdi>Streisand</bdi></h2>
+              <span class="quick-dl-os">آیفون (<bdi>iOS</bdi>) • رایگان</span>
+            </div>
           </div>
-          <h2 class="apple-card-title" style="font-size: 16px;">۵ لوکیشن و جبران ۲ برابری <bdi>SLA</bdi></h2>
-          <p class="apple-card-desc">آلمان، هلند، انگلیس، آمریکا و ترکیه با پورت تا ۱۰G و جبران خودکار ۲X قطعی بالای ۳ ساعت.</p>
-        </div>
-        <div class="apple-card">
-          <div class="apple-card-icon" aria-hidden="true">
-            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          <div class="quick-dl-actions">
+            <a href="https://apps.apple.com/app/streisand/id6450534064" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm w-full">دریافت از <bdi>App Store</bdi></a>
+            <a href="apps/streisand.html" class="btn btn-ghost btn-sm w-full">آموزش اتصال آیفون ←</a>
           </div>
-          <h2 class="apple-card-title" style="font-size: 16px;">معماری <bdi>No-Logs</bdi> و تمدید دستی</h2>
-          <p class="apple-card-desc">بدون ثبت تاریخچه وب‌گردی، تمدید ۱۰۰٪ دستی و ضمانت عودت وجه ۲۴ ساعته.</p>
         </div>
+
+        <div class="apple-card quick-dl-card">
+          <div class="quick-dl-head">
+            <img src="assets/icons/v2box.png" alt="V2Box" width="38" height="38">
+            <div>
+              <h2 class="quick-dl-name"><bdi>V2Box</bdi></h2>
+              <span class="quick-dl-os">آیفون و مک‌بوک • <bdi>M1/M2/M3</bdi></span>
+            </div>
+          </div>
+          <div class="quick-dl-actions">
+            <a href="https://apps.apple.com/app/v2box-v2ray-client/id6446814690" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm w-full">دریافت از <bdi>App Store</bdi></a>
+            <a href="apps/v2box.html" class="btn btn-ghost btn-sm w-full">آموزش <bdi>V2Box</bdi> ←</a>
+          </div>
+        </div>
+
+        <div class="apple-card quick-dl-card">
+          <div class="quick-dl-head">
+            <img src="assets/icons/v2rayn.png" alt="v2rayN" width="38" height="38">
+            <div>
+              <h2 class="quick-dl-name"><bdi>v2rayN</bdi></h2>
+              <span class="quick-dl-os">ویندوز ۶۴ بیت • نسخه ۷.۲۵.۶</span>
+            </div>
+          </div>
+          <div class="quick-dl-actions">
+            <a href="https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip" class="btn btn-primary btn-sm w-full">دانلود <bdi>Zip</bdi> ویندوز</a>
+            <a href="apps/v2rayn.html" class="btn btn-ghost btn-sm w-full">راهنمای <bdi>TUN Mode</bdi> ←</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-crosslinks">
+        <span>نیاز به کانفیگ آماده دارید؟</span>
+        <a href="https://roozaneh.github.io/v2ray-configs-iran/" target="_blank" rel="noopener noreferrer">کانفیگ‌های اپراتوری V2Ray ایران ←</a>
+        <a href="https://roozaneh.github.io/" target="_blank" rel="noopener noreferrer">هاب مرکزی روزنه نت ←</a>
       </div>
     </div>
   </section>
@@ -856,6 +891,38 @@
           </div>
         </article>
 
+      </div>
+
+      <!-- Trust Pillars -->
+      <div class="bento-grid bento-grid--4" style="text-align: right; margin-top: 28px;">
+        <div class="apple-card">
+          <div class="apple-card-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h2 class="apple-card-title" style="font-size: 16px;">اصالت سورس گیت‌هاب</h2>
+          <p class="apple-card-desc">باینری‌های خام و بدون دستکاری؛ قابل راستی‌آزمایی با <bdi>SHA-256</bdi> سازنده اصلی.</p>
+        </div>
+        <div class="apple-card">
+          <div class="apple-card-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          </div>
+          <h2 class="apple-card-title" style="font-size: 16px;">انتقال ۱۰۰٪ حجم (<bdi>Rollover</bdi>)</h2>
+          <p class="apple-card-desc">در تمدید پیش از انقضا یا تا ۳۰ روز بعد، تمام حجم باقی‌مانده به دوره جدید منتقل می‌شود.</p>
+        </div>
+        <div class="apple-card">
+          <div class="apple-card-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h2 class="apple-card-title" style="font-size: 16px;">۵ لوکیشن و جبران ۲ برابری <bdi>SLA</bdi></h2>
+          <p class="apple-card-desc">آلمان، هلند، انگلیس، آمریکا و ترکیه با پورت تا ۱۰G و جبران خودکار ۲X قطعی بالای ۳ ساعت.</p>
+        </div>
+        <div class="apple-card">
+          <div class="apple-card-icon" aria-hidden="true">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          </div>
+          <h2 class="apple-card-title" style="font-size: 16px;">معماری <bdi>No-Logs</bdi> و تمدید دستی</h2>
+          <p class="apple-card-desc">بدون ثبت تاریخچه وب‌گردی، تمدید ۱۰۰٪ دستی و ضمانت عودت وجه ۲۴ ساعته.</p>
+        </div>
       </div>
     </div>
   </section>
