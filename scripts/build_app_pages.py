@@ -226,8 +226,66 @@ PAGE_STYLES = """  <style>
   </style>"""
 
 
+def get_core_faqs():
+    return [
+        (
+            "تست رایگان روزنه نت چه شرایطی دارد و چطور فعال می‌شود؟",
+            "تست رایگان شامل ۲ گیگابایت حجم با اعتبار ۴۸ ساعت روی سرورهای تانل و مستقیم است و هر کاربر یک بار می‌تواند از طریق ربات @RoozanehNetBot آن را به‌صورت آنی دریافت کند.",
+        ),
+        (
+            "نسبت بین «روزنه نت» (roozaneh.github.io) و «لوکانِت» (lookanet.app) چیست؟",
+            "برند اصلی سرویس «روزنه نت» است و پلتفرم «لوکانِت» (lookanet.app) جزئی از مجموعه روزنه نت محسوب می‌شود؛ هر دو به یک زیرساخت، یک ربات (@RoozanehNetBot) و یک تیم پشتیبانی (@RoozanehHelp) متصل هستند.",
+        ),
+        (
+            "چطور لینک اشتراک (Subscription) را وارد کنم و بهترین سرور را انتخاب کنم؟",
+            "لینک اشتراک دریافتی از ربات را کپی کرده، در بخش افزودن اشتراک برنامه (v2rayNG در اندروید، V2Box در آیفون یا v2rayN در ویندوز/مک/لینوکس) وارد و به‌روزرسانی کنید؛ سپس یک بار تست پینگ بگیرید و به سروری با کمترین عدد پینگ (غیر از -1) متصل شوید.",
+        ),
+        (
+            "چرا همه کاربران یک لیست حدود ۱۰تایی کانفیگ دریافت می‌کنند؟ آیا برای هر اپراتور تنظیم خاصی لازم است؟",
+            "خیر؛ هر اشتراک حدود ۱۰ کانفیگ بهینه‌سازی‌شده (VLESS Reality، VLESS xhttp مستقیم و CDN و تانل ملی TCP TLS) دارد که روی تمام اپراتورهای موبایل و ثابت ایران کار می‌کنند و نیازی به تنظیمات دستی پیچیده نیست.",
+        ),
+        (
+            "ترافیک سرورهای تانل ملی چطور محاسبه می‌شود؟ آیا واقعاً نیم‌بهاست؟",
+            "بله؛ ترافیک سرورهای تانل ملی روزنه نت در سامانه لینک ایرانی به‌عنوان ترافیک داخلی ثبت شده و مصرف اینترنت شما روی آن‌ها نیم‌بها تا یک‌سوم محاسبه می‌شود.",
+        ),
+        (
+            "آیا آی‌پی سرویس‌ها ثابت و تمیز است و برای هوش مصنوعی و ترید مناسب است؟",
+            "بله؛ روی تمام پلن‌ها (انگلیس، هلند و تانل ملی) آی‌پی ثابت، تمیز، ضدنشت، ضدتبلیغات و ضد فیشینگ ارائه می‌شود و دسترسی پایدار به ChatGPT، Gemini، YouTube و صرافی‌ها دارد.",
+        ),
+        (
+            "چطور مطمئن شوم آی‌پی یا DNS سیستمم نشت ندارد؟",
+            "می‌توانید با تست رایگان ۲ گیگابایتی در سایت‌هایی مثل browserleaks.com یا ipleak.net اتصال خود را بررسی کنید. در ویندوز و مک، برای جلوگیری از نشت WebRTC و UDP/53 سیستم‌عامل، حتماً حالت TUN Mode را در v2rayN فعال کنید.",
+        ),
+        (
+            "آیا روی یک اشتراک می‌توان با چند گوشی و لپ‌تاپ هم‌زمان وصل شد؟",
+            "بله؛ سرویس روزنه نت هیچ محدودیتی برای تعداد کاربر هم‌زمان ندارد و می‌توانید هم‌زمان روی موبایل، لپ‌تاپ و تبلت (در تمام سیستم‌عامل‌ها) از یک اشتراک استفاده کنید.",
+        ),
+        (
+            "اگر حجم اشتراک در پایان ماه تمام نشود، می‌سوزد؟",
+            "خیر؛ با قابلیت انتقال ۱۰۰٪ حجم باقیمانده (Data Rollover)، حجم مصرف‌نشده شما هنگام تمدید به دوره جدید منتقل می‌شود.",
+        ),
+        (
+            "روش پرداخت چگونه است و تحویل سرویس چقدر زمان می‌برد؟",
+            "در حال حاضر پرداخت از طریق کارت‌به‌کارت ریالی انجام می‌شود (پرداخت رمزارز/کریپتو به‌زودی اضافه می‌شود). تحویل اکانت تست آنی و خودکار است؛ تایید فیش پلن‌های پولی در شیفت ۱۳:۰۰ تا ۰۳:۰۰ بامداد بین ۵ تا ۶۰ دقیقه و در ساعات دیگر حدود ۳۰ دقیقه تا ۲–۳ ساعت انجام می‌شود.",
+        ),
+        (
+            "اگر سرویس روی اینترنت من وصل نشد، هزینه برگردانده می‌شود؟",
+            "بله؛ اگر در ۲۴ ساعت اول پس از خرید نتوانید متصل شوید، به @RoozanehHelp پیام می‌دهید تا تیم پشتیبانی یک نوبت بررسی و راهنمایی انجام دهد و اگر باز هم اتصال برقرار نشد، کل مبلغ بدون قید و شرط عودت داده می‌شود.",
+        ),
+        (
+            "ساعات پاسخ‌گویی پشتیبانی انسانی چطور است؟",
+            "پشتیبانی انسانی در @RoozanehHelp به‌صورت ۲۴/۷ (تمام روزهای هفته و تعطیلات، به‌ویژه تمام تایم شب به وقت ایران) فعال است.",
+        ),
+    ]
+
+
+def get_all_faqs(app):
+    return list(app["faqs"]) + get_core_faqs()
+
+
 def build_json_ld(app):
     page_url = f"{BASE_URL}/apps/{app['id']}.html"
+    all_faqs = get_all_faqs(app)
     graph = [
         {
             "@type": "SoftwareApplication",
@@ -278,7 +336,7 @@ def build_json_ld(app):
                         "text": a
                     }
                 }
-                for q, a in app["faqs"]
+                for q, a in all_faqs
             ]
         }
     ]
@@ -327,8 +385,9 @@ def render_app_page(app):
             </div>
           </div>""")
 
+    all_faqs = get_all_faqs(app)
     faqs_html = []
-    for idx, (q, a) in enumerate(app["faqs"]):
+    for idx, (q, a) in enumerate(all_faqs):
         open_attr = " open" if idx == 0 else ""
         faqs_html.append(f"""          <details class="faq-item"{open_attr}>
             <summary class="faq-trigger">
@@ -385,6 +444,8 @@ def render_app_page(app):
       y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     }})(window, document, "clarity", "script", "zip7qlr39v");
   </script>
+  <!-- Umami Analytics -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="8f704d9b-b967-4e18-9dc1-bbb9d14583bb"></script>
 </head>
 <body>
 
@@ -400,6 +461,7 @@ def render_app_page(app):
       </a>
       <nav class="nav-links" aria-label="منوی اصلی">
         <a href="../index.html#downloads" class="nav-link is-active">همه کلاینت‌ها</a>
+        <a href="../troubleshooting.html" class="nav-link">مرکز عیب‌یابی</a>
         <a href="../index.html#whitepaper" class="nav-link">دانشنامه فنی</a>
         <a href="../index.html#pricing" class="nav-link">تعرفه‌ها</a>
         <a href="../privacy.html" class="nav-link">حریم خصوصی</a>
@@ -412,6 +474,7 @@ def render_app_page(app):
     <div id="mobile-nav" class="mobile-nav">
       <div class="mobile-nav-list">
         <a href="../index.html#downloads" class="mobile-nav-link">همه کلاینت‌ها</a>
+        <a href="../troubleshooting.html" class="mobile-nav-link">مرکز عیب‌یابی و <bdi>TUN Mode</bdi></a>
         <a href="../index.html#whitepaper" class="mobile-nav-link">دانشنامه فنی</a>
         <a href="../index.html#pricing" class="mobile-nav-link">تعرفه‌ها</a>
         <a href="../privacy.html" class="mobile-nav-link">حریم خصوصی</a>
@@ -464,9 +527,9 @@ def render_app_page(app):
       </section>
 
       <!-- Builds Section -->
-      <section class="app-section">
+      <section id="builds" class="app-section">
         <div class="app-section-head">
-          <h2 class="app-section-title">جدول تمامی نسخه‌ها و معماری‌های رسمی (<bdi>{app['name']}</bdi>)</h2>
+          <h2 class="app-section-title"><a href="#builds" class="section-anchor-link" data-clarity-event="section_title_click">جدول تمامی نسخه‌ها و معماری‌های رسمی (<bdi>{app['name']}</bdi>)</a></h2>
           <p class="app-section-sub">دسترسی مستقیم به بسته‌های تفکیک‌شده پردازنده و پلتفرم از منبع رسمی توسعه‌دهنده</p>
         </div>
         <div class="build-list">
@@ -475,13 +538,13 @@ def render_app_page(app):
       </section>
 
       <!-- Security & Trust Callout -->
-      <section class="app-section">
+      <section id="security" class="app-section">
         <div class="apple-card trust-banner">
           <div class="trust-banner-icon" aria-hidden="true">
             <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
           </div>
           <div>
-            <h2 class="apple-card-title">تضمین اصالت کد منبع و سلامت فایل‌های رسمی</h2>
+            <h2 class="apple-card-title"><a href="#security" class="section-anchor-link" data-clarity-event="section_title_click">تضمین اصالت کد منبع و سلامت فایل‌های رسمی</a></h2>
             <p class="apple-card-desc mb-4">
               {app['security_note']} تمامی بسته‌های دانلودی این صفحه مستقیم از انتشار رسمی گیت‌هاب یا اپ‌استور لینک‌دهی شده‌اند و هیچ تغییری در ساختار باینری آن‌ها اعمال نگردیده است.
             </p>
@@ -495,21 +558,24 @@ def render_app_page(app):
       </section>
 
       <!-- Setup Guide -->
-      <section class="app-section">
+      <section id="setup" class="app-section">
         <div class="app-section-head">
-          <h2 class="app-section-title">راهنمای گام‌به‌گام راه‌اندازی <bdi>{app['name']}</bdi></h2>
+          <h2 class="app-section-title"><a href="#setup" class="section-anchor-link" data-clarity-event="section_title_click">راهنمای گام‌به‌گام راه‌اندازی <bdi>{app['name']}</bdi></a></h2>
           <p class="app-section-sub">مراحل ساده اتصال در کمتر از یک دقیقه بدون نیاز به پیکربندی دستی پیچیده</p>
         </div>
         <div class="bento-grid bento-grid--2">
 {chr(10).join(steps_html)}
         </div>
+        <div class="mt-4">
+          <a href="../troubleshooting.html" class="btn btn-secondary btn-sm">راهنمای کامل وارد کردن ساب، تست پینگ و <bdi>TUN Mode</bdi> در مرکز عیب‌یابی ←</a>
+        </div>
       </section>
 
       <!-- Dedicated FAQ -->
-      <section class="app-section">
+      <section id="faq" class="app-section">
         <div class="app-section-head">
-          <h2 class="app-section-title">سوالات متداول کلاینت <bdi>{app['name']}</bdi></h2>
-          <p class="app-section-sub">پاسخ دقیق به پرسش‌های پرتکرار نصب، پینگ و اتصال پایدار</p>
+          <h2 class="app-section-title"><a href="#faq" class="section-anchor-link" data-clarity-event="section_title_click">سوالات متداول کلاینت <bdi>{app['name']}</bdi> و سرویس روزنه نت</a></h2>
+          <p class="app-section-sub">پاسخ دقیق به پرسش‌های پرتکرار نصب، تست پینگ، ضدنشت و قوانین اشتراک</p>
         </div>
         <div class="faq-list" style="max-width: 100%;">
 {chr(10).join(faqs_html)}
@@ -517,15 +583,41 @@ def render_app_page(app):
       </section>
 
       <!-- Testing CTA Banner -->
-      <section>
+      <section class="app-section">
         <div class="apple-card cta-banner">
           <div>
-            <h3 class="apple-card-title">نیاز به کانفیگ تست رایگان ۳ روزه دارید؟</h3>
-            <p class="apple-card-desc">دریافت آنی ۲ تا ۳ گیگابایت اشتراک تست <bdi>VLESS Reality</bdi> روی ۵ لوکیشن فعال (آلمان، هلند، انگلیس، آمریکا، ترکیه) از ربات تلگرام روزنه نت.</p>
+            <h3 class="apple-card-title">نیاز به کانفیگ تست رایگان ۲ گیگابایتی (۴۸ ساعته) دارید؟</h3>
+            <p class="apple-card-desc">دریافت آنی و خودکار اشتراک تست ۲ گیگابایت (۴۸ ساعته) روی سرورهای <strong>هلند، انگلیس و تانل ملی نیم‌بها</strong> از ربات تلگرام روزنه نت (<bdi>RoozanehNetBot</bdi>) — بدون نیاز به کارت بانکی، با آی‌پی ثابت تمیز و ضدنشت.</p>
           </div>
           <a href="{bot_url}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             ورود به ربات و دریافت تست رایگان
           </a>
+        </div>
+      </section>
+
+      <!-- Global Human Support Banner -->
+      <section id="support">
+        <div class="support-banner">
+          <h2 class="support-banner-title">آیا نیاز به پشتیبانی انسانی دارید؟ (پاسخ‌گویی ۲۴/۷، به‌ویژه تمام تایم شب ایران)</h2>
+          <p class="support-banner-desc">موضوع خود را انتخاب کنید تا مستقیم با پیام آماده وارد گفت‌وگو با پشتیبانی <bdi>@RoozanehHelp</bdi> شوید:</p>
+          <div class="support-topics">
+            <a href="https://t.me/RoozanehHelp?text=سلام،%20در%20اتصال%20یا%20گرفتن%20پینگ%20مشکل%20دارم." target="_blank" rel="noopener noreferrer" class="support-topic-btn" data-clarity-event="support_topic_click" data-topic="ping_connect">
+              <span>مشکل در اتصال یا گرفتن پینگ</span>
+              <span>←</span>
+            </a>
+            <a href="https://t.me/RoozanehHelp?text=سلام،%20برای%20اضافه%20کردن%20لینک%20ساب%20و%20نصب%20برنامه%20نیاز%20به%20راهنمایی%20دارم." target="_blank" rel="noopener noreferrer" class="support-topic-btn" data-clarity-event="support_topic_click" data-topic="sub_install">
+              <span>راهنمای اضافه کردن لینک ساب و نصب برنامه</span>
+              <span>←</span>
+            </a>
+            <a href="https://t.me/RoozanehHelp?text=سلام،%20برای%20پیگیری%20پرداخت%20و%20تایید%20فیش%20پیام%20می‌دهم." target="_blank" rel="noopener noreferrer" class="support-topic-btn" data-clarity-event="support_topic_click" data-topic="payment_receipt">
+              <span>پیگیری تایید فیش پرداخت یا تمدید</span>
+              <span>←</span>
+            </a>
+            <a href="https://t.me/RoozanehHelp?text=سلام،%20درخواست%20مشاوره%20یا%20بررسی%20ضمانت%20۲۴%20ساعته%20دارم." target="_blank" rel="noopener noreferrer" class="support-topic-btn" data-clarity-event="support_topic_click" data-topic="refund_advice">
+              <span>مشاوره پیش از خرید و درخواست عودت وجه (ضمانت ۲۴ ساعته)</span>
+              <span>←</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -555,6 +647,7 @@ def render_app_page(app):
             <li><a href="https://roozaneh.github.io/v2ray-configs-iran/" target="_blank" rel="noopener noreferrer">کانفیگ‌های <bdi>V2Ray</bdi> ایران</a></li>
             <li><a href="https://roozaneh.github.io/iran-tunnel-v2ray-netmeli/" target="_blank" rel="noopener noreferrer">تانل اینترنت ملی</a></li>
             <li><a href="../index.html">پرتال دانلود کلاینت‌ها</a></li>
+            <li><a href="../troubleshooting.html">مرکز عیب‌یابی و <bdi>TUN Mode</bdi></a></li>
           </ul>
         </div>
         <div>
@@ -580,12 +673,48 @@ def render_app_page(app):
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© ۱۴۰۵ روزنه نت (<bdi>Roozaneh Net</bdi>) — کلاینت‌های معرفی‌شده پروژه‌های مستقل متن‌باز هستند.</span>
-        <span>تحلیل ترافیک با <bdi>GoatCounter</bdi> و <bdi>Microsoft Clarity</bdi> بدون ذخیره داده شخصی</span>
+        <span>© ۱۴۰۵ روزنه نت (<bdi>Roozaneh Net</bdi>) — پلتفرم لوکانِت (<bdi>lookanet.app</bdi>) جزئی از مجموعه روزنه نت است. کلاینت‌های معرفی‌شده پروژه‌های مستقل متن‌باز هستند.</span>
+        <span>تحلیل ترافیک با <bdi>GoatCounter</bdi>، <bdi>Umami</bdi> و <bdi>Microsoft Clarity</bdi> بدون ذخیره داده شخصی</span>
       </div>
     </div>
   </footer>
 
+  <script>
+    (function () {{
+      document.addEventListener("click", function (e) {{
+        var clarityEl = e.target && e.target.closest ? e.target.closest("[data-clarity-event]") : null;
+        if (clarityEl && typeof window.clarity === "function") {{
+          window.clarity("event", clarityEl.getAttribute("data-clarity-event"));
+        }}
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (!a) return;
+        var href = a.getAttribute("href") || "";
+        var utm = new URLSearchParams(window.location.search).get("utm_source") || "none";
+        if (href.indexOf("t.me/RoozanehNetBot") !== -1) {{
+          var startTag = "direct";
+          try {{ startTag = new URL(href, window.location.origin).searchParams.get("start") || "direct"; }} catch (_) {{}}
+          if (typeof window.umami !== "undefined" && typeof window.umami.track === "function") {{
+            window.umami.track("bot_cta_click", {{ section: window.location.pathname, tag: startTag, utm_source: utm, referrer: document.referrer || "direct" }});
+          }}
+          if (typeof window.clarity === "function") {{ window.clarity("event", "bot_cta_click"); }}
+        }} else if (href.indexOf("github.com/") !== -1 && (href.indexOf("/releases") !== -1 || href.indexOf(".apk") !== -1 || href.indexOf(".zip") !== -1 || href.indexOf(".exe") !== -1 || href.indexOf(".dmg") !== -1 || href.indexOf(".pkg") !== -1 || href.indexOf(".AppImage") !== -1)) {{
+          if (typeof window.umami !== "undefined" && typeof window.umami.track === "function") {{
+            window.umami.track("client_download_click", {{ section: window.location.pathname, target: href.slice(0, 120), utm_source: utm }});
+          }}
+          if (typeof window.clarity === "function") {{ window.clarity("event", "client_download_click"); }}
+        }} else if (href.indexOf("apps.apple.com/") !== -1) {{
+          if (typeof window.clarity === "function") {{ window.clarity("event", "client_download_click"); }}
+        }}
+      }});
+      document.querySelectorAll("details.faq-item").forEach(function (item) {{
+        item.addEventListener("toggle", function () {{
+          if (item.open && typeof window.clarity === "function") {{
+            window.clarity("event", "faq_toggle");
+          }}
+        }});
+      }});
+    }})();
+  </script>
 </body>
 </html>
 """
@@ -620,7 +749,7 @@ def get_apps_data():
             ],
             "tutorial_steps": [
                 ("نصب فایل یونیورسال", "فایل نصبی دانلود شده را لمس کرده و گزینه Install را بزنید. در صورت نمایش اخطار Play Protect، گزینه جزئیات بیشتر (More Details) و سپس Install Anyway را انتخاب فرمایید."),
-                ("دریافت کانفیگ تست", "کد کانفیگ یا لینک اشتراک خود را کپی کنید (می‌توانید از ربات <a href=\"https://t.me/RoozanehNetBot?start=app_v2rayng\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent\">@RoozanehNetBot</a> کانفیگ تست ۳ روزه ۲ تا ۳ گیگابایت دریافت کنید)."),
+                ("دریافت کانفیگ تست", "کد کانفیگ یا لینک اشتراک خود را کپی کنید (می‌توانید از ربات <a href=\"https://t.me/RoozanehNetBot?start=app_v2rayng\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent\">@RoozanehNetBot</a> کانفیگ تست رایگان ۲ گیگابایتی ۴۸ ساعته دریافت کنید)."),
                 ("افزودن به برنامه", "برنامه v2rayNG را باز کنید، آیکون + در بالای صفحه را بزنید و گزینه Import config from Clipboard را لمس نمایید."),
                 ("اتصال پایدار", "کانفیگ افزوده‌شده را لمس کرده و دکمه دایره‌ای V در پایین صفحه را فشار دهید تا اتصال برقرار شود.")
             ],
@@ -656,7 +785,7 @@ def get_apps_data():
             "tutorial_steps": [
                 ("دانلود و نصب", "فایل Happ.apk را دانلود کرده و روی گوشی خود نصب نمایید."),
                 ("کپی لینک سابسکریپشن", "لینک سابسکریپشن هوشمند روزنه نت را از ربات <a href=\"https://t.me/RoozanehNetBot?start=dl_clients\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent\">@RoozanehNetBot</a> کپی کنید."),
-                ("افزودن و بروزرسانی", "برنامه Happ را باز کنید، لینک را در بخش سابسکریپشن وارد کنید تا لیست سرورهای ۵ لوکیشن بارگذاری شود."),
+                ("افزودن و بروزرسانی", "برنامه Happ را باز کنید، لینک را در بخش سابسکریپشن وارد کنید تا لیست سرورهای هلند، انگلیس و تانل ملی بارگذاری شود."),
                 ("اتصال فوری", "دکمه اتصال بزرگ وسط صفحه را لمس کنید تا اتصال برقرار شود.")
             ],
             "faqs": [
@@ -706,8 +835,8 @@ def get_apps_data():
             "icon": "v2rayn.png",
             "version": "۷.۲۵.۶ (<bdi>7.25.6</bdi>)",
             "schema_version": "7.25.6",
-            "os": "ویندوز ۱۰ و ۱۱ و <bdi>macOS</bdi>",
-            "schema_os": "Windows",
+            "os": "ویندوز ۱۰ و ۱۱، <bdi>macOS</bdi> و لینوکس",
+            "schema_os": "Windows, macOS, Linux",
             "developer": "<bdi>2dust</bdi> (گیت‌هاب رسمی)",
             "license": "<bdi>GPL v3.0</bdi> (متن‌باز)",
             "core": "<bdi>Xray-core / Sing-box Core</bdi>",
