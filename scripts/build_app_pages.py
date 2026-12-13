@@ -2,7 +2,7 @@
 """
 Dedicated App Page Generator for Roozaneh Net Client Portal
 Generates standalone, Apple Light corporate detail pages in apps/<app>.html
-using ../assets/css/apple-ui.css and ../assets/brand/* (zero external CDN).
+using ../assets/css/apple-ui.css?v=20261213 and ../assets/brand/* (zero external CDN).
 """
 import html
 import json
@@ -431,7 +431,7 @@ def render_app_page(app):
 {json_ld}
   </script>
 
-  <link rel="stylesheet" href="../assets/css/apple-ui.css">
+  <link rel="stylesheet" href="../assets/css/apple-ui.css?v=20261213">
 {PAGE_STYLES}
 
   <!-- GoatCounter Analytics -->
