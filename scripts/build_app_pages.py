@@ -233,8 +233,8 @@ def get_core_faqs():
             "تست رایگان شامل ۲ گیگابایت حجم با اعتبار ۴۸ ساعت روی سرورهای تانل و مستقیم است و هر کاربر یک بار می‌تواند از طریق ربات @RoozanehNetBot آن را به‌صورت آنی دریافت کند.",
         ),
         (
-            "نسبت بین «روزنه نت» (roozaneh.github.io) و «لوکانِت» (lookanet.app) چیست؟",
-            "برند اصلی سرویس «روزنه نت» است و پلتفرم «لوکانِت» (lookanet.app) جزئی از مجموعه روزنه نت محسوب می‌شود؛ هر دو به یک زیرساخت، یک ربات (@RoozanehNetBot) و یک تیم پشتیبانی (@RoozanehHelp) متصل هستند.",
+            "نسبت بین roozaneh.github.io و roozaneh.pages.dev چیست؟",
+            "برند اصلی سرویس «روزنه نت» است و پورتال «روزنه نت» (roozaneh.pages.dev) بخش آموزشی و عیب‌یابی مجموعه روزنه نت محسوب می‌شود؛ هر دو به یک زیرساخت، یک ربات (@RoozanehNetBot) و یک تیم پشتیبانی (@RoozanehHelp) متصل هستند.",
         ),
         (
             "چطور لینک اشتراک (Subscription) را وارد کنم و بهترین سرور را انتخاب کنم؟",
@@ -673,7 +673,7 @@ def render_app_page(app):
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© ۱۴۰۵ روزنه نت (<bdi>Roozaneh Net</bdi>) — پلتفرم لوکانِت (<bdi>lookanet.app</bdi>) جزئی از مجموعه روزنه نت است. کلاینت‌های معرفی‌شده پروژه‌های مستقل متن‌باز هستند.</span>
+        <span>© ۱۴۰۵ روزنه نت (<bdi>Roozaneh Net</bdi>) — پورتال آموزشی روزنه نت (<bdi>roozaneh.pages.dev</bdi>) بخشی از مجموعه روزنه نت است. کلاینت‌های معرفی‌شده پروژه‌های مستقل متن‌باز هستند.</span>
         <span>تحلیل ترافیک با <bdi>GoatCounter</bdi>، <bdi>Umami</bdi> و <bdi>Microsoft Clarity</bdi> بدون ذخیره داده شخصی</span>
       </div>
     </div>
