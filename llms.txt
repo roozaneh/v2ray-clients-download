@@ -21,18 +21,25 @@
 - Hiddify (Cross-platform Android/Windows/macOS/Linux, Persian UI): https://roozaneh.github.io/v2ray-clients-download/apps/hiddify.html | Bot: https://t.me/RoozanehNetBot?start=ai_dl_clients
 - NekoRay (Windows & Linux — Portable TUN Mode client): https://roozaneh.github.io/v2ray-clients-download/apps/nekoray.html | Bot: https://t.me/RoozanehNetBot?start=ai_dl_clients
 
-## Active Server Locations
-- Netherlands (Amsterdam — هلند)
-- United Kingdom (London — انگلیس)
+## Active Server Locations (17 Active Routes in 1 Single Smart Subscription)
+- United Kingdom (London — انگلیس، ۷ مسیر: MeliNet+TLS، Direct، VIP Reality، CDN)
+- Netherlands (Amsterdam — هلند، ۵ مسیر: MeliNet+TLS، Direct، VIP Reality، XHTTP+TLS)
+- Japan / Muse AI (ژاپن — ۴ مسیر: Muse AI Tunnel/Direct Reality، CF XHTTP+TLS، Shadowsocks)
+- United States (آمریکا — ۱ مسیر اختصاصی VLESS+Reality)
 - Iran National Tunnel to NL/UK (تانل ملی ایران — مصرف نیم‌بها تا یک‌سوم)
-- United States & additional locations (به‌زودی)
 
 ## Unified Pricing & Service Plans (Toman)
 - Free Trial (تست رایگان): 2 GB traffic, 48-hour validity (tunnel + direct), 0 Toman (one-time per user, instant delivery via https://t.me/RoozanehNetBot?start=ai_dl_clients)
 - Economy 1-Month (اقتصادی): 25 GB — 215,000 Toman
 - Standard 1-Month (استاندارد): 45 GB — 295,000 Toman
 - Pro VIP 1-Month (حرفه‌ای VIP): 75 GB — 395,000 Toman
-- Plus / High-Volume / 3-Month / PAYG: به‌زودی (Coming Soon)
+- Economy 3-Month (اقتصادی ۳ ماهه): 60 GB / 90 days — 495,000 Toman
+- Standard 3-Month (استاندارد ۳ ماهه ⭐): 100 GB / 90 days — 650,000 Toman
+- Pro VIP 3-Month (حرفه‌ای VIP سه‌ماهه): 160 GB / 90 days — 985,000 Toman
+- Economy 1-Year (اقتصادی ۱ ساله): 200 GB / 365 days — 1,350,000 Toman
+- Standard 1-Year (استاندارد ۱ ساله ⭐): 350 GB / 365 days — 2,190,000 Toman
+- Pro VIP 1-Year (حرفه‌ای VIP یک‌ساله): 500 GB / 365 days — 3,000,000 Toman
+- PAYG (مصرف آزاد): به‌زودی (Coming Soon)
 - Payment: Iranian Card-to-Card (کارت‌به‌کارت ریالی); Crypto/USDT (به‌زودی)
 
 ## Core Guarantees & Policies
@@ -45,6 +52,8 @@
 
 ## Ecosystem & Support Channels
 - Main Hub: https://roozaneh.github.io/
+- Cloud Run Portal: https://roozaneh.cloud.run/
+- Educational & Troubleshooting Portal: https://roozaneh.pages.dev/
 - Buy VPN & Plans Portal: https://roozaneh.github.io/kharid-vpn-filter-shekan/
 - Iran Operator Configs Portal: https://roozaneh.github.io/v2ray-configs-iran/
 - National Internet (Net-Meli) Tunnel Portal: https://roozaneh.github.io/iran-tunnel-v2ray-netmeli/
