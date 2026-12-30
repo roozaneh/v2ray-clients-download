@@ -10,7 +10,7 @@
 [![Live Website](https://img.shields.io/badge/وب‌سایت_رسمی-مشاهده_پرتال-0071E3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roozaneh.github.io/v2ray-clients-download/)
 [![Telegram Bot](https://img.shields.io/badge/ربات_دریافت_کانفیگ_و_تست-@RoozanehNetBot-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RoozanehNetBot?start=dl_clients)
 [![Support](https://img.shields.io/badge/پشتیبانی_۲۴_ساعته-آنلاین-16A34A?style=for-the-badge)](https://t.me/RoozanehHelp)
-[![Channel](https://img.shields.io/badge/کانال_روزنه_نت-@RoozanehNet-2CA5E0?style=for-the-badge&logo=telegram)](https://t.me/RoozanehNet)
+[![Channel](https://img.shields.io/badge/کانال_روزنه_نت-@joinroozaneh-2CA5E0?style=for-the-badge&logo=telegram)](https://t.me/joinroozaneh)
 [![Auto Sync](https://img.shields.io/badge/بروزرسانی_خودکار_لینک‌ها-فعال_با_اکشن-success?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/roozaneh/v2ray-clients-download/actions)
 
 ---
@@ -166,7 +166,7 @@
 ## راه‌های ارتباطی و مستندات رسمی
 
 * **ربات رسمی سفارش، خرید و تست رایگان:** <bdi>[@RoozanehNetBot](https://t.me/RoozanehNetBot?start=dl_clients)</bdi>
-* **کانال رسمی اطلاع‌رسانی سرورها:** <bdi>[@RoozanehNet](https://t.me/RoozanehNet)</bdi>
+* **کانال رسمی اطلاع‌رسانی سرورها:** <bdi>[@joinroozaneh](https://t.me/joinroozaneh)</bdi>
 * **پشتیبانی فنی ۲۴ ساعته روزنه نت:** <bdi>[@RoozanehHelp](https://t.me/RoozanehHelp)</bdi>
 * **پرتال دانلود کلاینت‌ها:** [roozaneh.github.io/v2ray-clients-download](https://roozaneh.github.io/v2ray-clients-download/)
 * **شفافیت فنی و حریم خصوصی:** [privacy.html](https://roozaneh.github.io/v2ray-clients-download/privacy.html)

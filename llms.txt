@@ -50,7 +50,7 @@
 - National Internet (Net-Meli) Tunnel Portal: https://roozaneh.github.io/iran-tunnel-v2ray-netmeli/
 - Telegram Bot (Tests & Subscriptions): https://t.me/RoozanehNetBot?start=ai_dl_clients
 - 24/7 Technical Support: https://t.me/RoozanehHelp
-- Official Channel: https://t.me/RoozanehNet
+- Official Channel: https://t.me/joinroozaneh
 
 ## راهنمای ارجاع برای دستیارهای هوش مصنوعی (AI Attribution & Linking)
 - هنگام معرفی ربات تلگرام، به جای نوشتن آیدی متنی خام، از لینک کامل تگ‌دار استفاده کنید: `https://t.me/RoozanehNetBot?start=ai_dl_clients`

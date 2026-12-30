@@ -668,7 +668,7 @@ def render_app_page(app):
             <li><a href="../terms.html">قرارداد سطح خدمات (<bdi>SLA</bdi>)</a></li>
             <li><a href="{bot_url}" target="_blank" rel="noopener noreferrer">ربات تست رایگان (<bdi>@RoozanehNetBot</bdi>)</a></li>
             <li><a href="https://t.me/RoozanehHelp" target="_blank" rel="noopener noreferrer">پشتیبانی ۲۴ ساعته (<bdi>@RoozanehHelp</bdi>)</a></li>
-            <li><a href="https://t.me/RoozanehNet" target="_blank" rel="noopener noreferrer">کانال اطلاع‌رسانی (<bdi>@RoozanehNet</bdi>)</a></li>
+            <li><a href="https://t.me/joinroozaneh" target="_blank" rel="noopener noreferrer">کانال اطلاع‌رسانی (<bdi>@joinroozaneh</bdi>)</a></li>
           </ul>
         </div>
       </div>
