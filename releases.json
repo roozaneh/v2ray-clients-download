@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T23:15:19.001947+00:00",
+  "last_updated": "2027-01-01T05:50:16.162406+00:00",
   "clients": {
     "v2rayNG": {
       "repo": "2dust/v2rayNG",
@@ -35,19 +35,19 @@
     },
     "Hiddify_Android": {
       "repo": "hiddify/hiddify-app",
-      "tag": "v5.9.15",
+      "tag": "v6.4.0",
       "asset_name": "Hiddify-Android-universal.apk",
-      "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk",
-      "size_mb": 179.27,
-      "updated_at": "2026-11-19T07:45:14Z"
+      "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-universal.apk",
+      "size_mb": 183.46,
+      "updated_at": "2026-12-31T23:39:46Z"
     },
     "Hiddify_Windows": {
       "repo": "hiddify/hiddify-app",
-      "tag": "v5.9.15",
+      "tag": "v6.4.0",
       "asset_name": "Hiddify-Windows-Setup-x64.exe",
-      "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.exe",
-      "size_mb": 48.84,
-      "updated_at": "2026-11-19T07:45:06Z"
+      "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.exe",
+      "size_mb": 52.26,
+      "updated_at": "2026-12-31T23:39:55Z"
     },
     "v2rayN": {
       "repo": "2dust/v2rayN",
